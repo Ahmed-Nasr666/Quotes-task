@@ -1,0 +1,14 @@
+.fs-80{
+  font-size: 80px;
+}
+.content button{
+  width: 230px;
+  height: 80px;
+  cursor: auto;
+  background-color: blue;
+  color: white;
+  font-size: 14px;
+}
+.content button:hover{
+  background-color: green;
+}
